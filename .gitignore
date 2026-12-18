@@ -1,4 +1,6 @@
+tesla.pem
+*.pem
+.env
 venv/
 node_modules/
-*.pem
 __pycache__/
